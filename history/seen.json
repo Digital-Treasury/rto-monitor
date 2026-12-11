@@ -1386,6 +1386,18 @@
       "title_hash": "2649cea4",
       "captured": "2026-12-10",
       "source": "TEQSA News"
+    },
+    {
+      "url": "https://training.gov.au/news/subscription-service-live-traininggovau",
+      "title_hash": "ac438728",
+      "captured": "2026-12-11",
+      "source": "training.gov.au"
+    },
+    {
+      "url": "https://www.asqa.gov.au/node/3064",
+      "title_hash": "3fb41183",
+      "captured": "2026-12-11",
+      "source": "ASQA Latest News"
     }
   ]
 }

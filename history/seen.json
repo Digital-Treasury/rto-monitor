@@ -1398,6 +1398,30 @@
       "title_hash": "3fb41183",
       "captured": "2026-12-11",
       "source": "ASQA Latest News"
+    },
+    {
+      "url": "https://www.jobsandskills.gov.au/news/regional-labour-market-conditions-vary-across-australia",
+      "title_hash": "7cb7a035",
+      "captured": "2026-12-14",
+      "source": "Jobs and Skills Australia"
+    },
+    {
+      "url": "https://www.jobsandskills.gov.au/news/webinar-connecting-skills-across-education-and-occupation",
+      "title_hash": "84534ff0",
+      "captured": "2026-12-14",
+      "source": "Jobs and Skills Australia"
+    },
+    {
+      "url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/vet-student-outcomes-2026",
+      "title_hash": "fa83bec9",
+      "captured": "2026-12-14",
+      "source": "NCVER News"
+    },
+    {
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-316mr-asic-disqualifies-jody-elliss-from-managing-corporations-for-two-years-and-six-months",
+      "title_hash": "bd6879e8",
+      "captured": "2026-12-14",
+      "source": "ASIC Newsroom"
     }
   ]
 }

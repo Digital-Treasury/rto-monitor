@@ -1464,6 +1464,30 @@
       "title_hash": "84446303",
       "captured": "2026-12-22",
       "source": "Jobs and Skills Australia"
+    },
+    {
+      "url": "https://training.gov.au/news/planned-service-outage",
+      "title_hash": "df115391",
+      "captured": "2026-12-23",
+      "source": "training.gov.au"
+    },
+    {
+      "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services",
+      "title_hash": "ee876274",
+      "captured": "2026-12-23",
+      "source": "ASIC Newsroom"
+    },
+    {
+      "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-updates-guidance-for-financial-and-sustainability-reporting-to-reflect-new-thresholds",
+      "title_hash": "a1d60903",
+      "captured": "2026-12-23",
+      "source": "ASIC Newsroom"
+    },
+    {
+      "url": "https://skillsinsight.com.au/news/ag-trade-apprenticeship-additional-consultation-opportunity/",
+      "title_hash": "5629a7ab",
+      "captured": "2026-12-23",
+      "source": "Skills Insight"
     }
   ]
 }
